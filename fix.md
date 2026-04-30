@@ -1,3 +1,4 @@
 # WebSocket fix
 # Race condition
 # Zustand
+# Rate limiting
