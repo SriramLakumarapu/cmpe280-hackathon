@@ -2,3 +2,4 @@
 # Race condition
 # Zustand
 # Rate limiting
+# Vitest
